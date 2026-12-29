@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dabloon Tokens</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="panel">
+    <header class="hero">
+      <img class="hero-icon" src="icons/icon-48.png" width="48" height="48" alt="">
+      <div class="hero-copy">
+        <h1>Dabloon Tokens</h1>
+        <p class="tagline">Token → Dabloon, wherever it counts.</p>
+      </div>
+    </header>
+
+    <div class="content">
+      <div id="status" class="status" data-tone="checking" role="status" aria-live="polite">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span class="status-copy">
+          <strong id="status-text">Checking this page…</strong>
+          <span id="status-detail" class="status-detail"></span>
+        </span>
+      </div>
+
+      <section class="settings" aria-label="Dabloon settings">
+        <label class="setting" for="enabled">
+          <span class="setting-copy">
+            <span class="setting-title">Replacement on</span>
+            <span class="setting-hint" id="enabled-hint">Master switch. Off restores the original words instantly.</span>
+          </span>
+          <input class="switch" id="enabled" type="checkbox" role="switch" aria-describedby="enabled-hint">
+        </label>
+
+        <label class="setting" for="allSites">
+          <span class="setting-copy">
+            <span class="setting-title">All websites</span>
+            <span class="setting-hint" id="all-sites-hint">Also replace outside the built-in AI site list.</span>
+          </span>
+          <input class="switch" id="allSites" type="checkbox" role="switch" aria-describedby="all-sites-hint">
+        </label>
+
+        <label class="setting" for="chaosMode">
+          <span class="setting-copy">
+            <span class="setting-title">Every-word chaos mode</span>
+            <span class="setting-hint" id="chaos-hint">Every word becomes Dabloon, not just “token”. Very silly.</span>
+          </span>
+          <input class="switch switch-chaos" id="chaosMode" type="checkbox" role="switch" aria-describedby="chaos-hint">
+        </label>
+      </section>
+
+      <p id="error" class="error" role="alert" hidden></p>
+
+      <footer class="footer">
+        <p>Settings save automatically and apply to open tabs. Nothing leaves your browser.</p>
+        <p class="version">v1.0.0</p>
+      </footer>
+    </div>
+  </main>
+
+  <script src="sites.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

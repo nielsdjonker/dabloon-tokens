@@ -1,0 +1,4 @@
+dist/
+tests/geckodriver.log
+__pycache__/
+*.pyc
